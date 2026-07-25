@@ -1,0 +1,20 @@
+{
+  "e1who": "Three households on the same street without a piped connection",
+  "e1said": "We've complained to the ward office for two years and nothing changes.",
+  "e1did": "Store water in open drums, boil it when they can afford to, walk to a relative's house with a connection",
+  "e1surprise": "Every complaint disappears into a different office each time. No one — not the ward, not the residents themselves — can point to a record and say 'this street has reported five times.'",
+  "ptA": "Complaints are scattered, undocumented, and easy to ignore",
+  "ptB": "There's a visible, cumulative record the ward office can't claim it never saw",
+  "povU": "residents without a reliable water connection",
+  "povN": "one place to log and track every complaint about their street",
+  "povI": "right now nothing proves a complaint was ever made, so nothing builds into pressure",
+  "ideas": "A simple public map where residents drop a pin and log 'no water today' — turning scattered complaints into a visible pattern over time\nA reference number generated per report, so a resident can say 'this is complaint #14 for this street'\nAn SMS reporting line for residents without smartphones, feeding the same map\nA public leaderboard showing which wards respond fastest and slowest to logged complaints\nA weekly auto-generated summary sent to the ward office and a local journalist or councillor",
+  "p4idea": "A one-page web map, buildable in a weekend, where anyone can drop a pin and log 'no water' with a date — no login needed",
+  "p4q": "Does a visible, cumulative record change how people feel about reporting, and how the ward office responds?",
+  "p4mat": "A free mapping library, a simple form, one afternoon testing it with real residents",
+  "p4expect": "We expect the map to matter less on its own than what it makes possible — testing whether people use it more than once, and whether a visible pattern gets a different response than a single complaint did",
+  "t5who": "10 households, using the map for 2 weeks",
+  "t5watch": "Whether people log more than once, and whether the accumulated pins get shown to or discussed with the ward office",
+  "t5wrong": "If people stop logging after the first try, the tool isn't the blocker — belief that logging changes anything is, and the design needs to prove value faster",
+  "t5learn": ""
+}

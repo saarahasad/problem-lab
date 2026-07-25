@@ -1,0 +1,20 @@
+{
+  "e1who": "A self-taught electrician and a tailor, both working informally for years",
+  "e1said": "Everyone in the market knows my work is good. Outside that, nobody's ever heard of me.",
+  "e1did": "Rely entirely on word-of-mouth within a two- or three-block radius",
+  "e1surprise": "Certification isn't the ask — buyers here have never once requested one. What actually moves work is being able to see someone's past jobs and hear from someone who's used them before.",
+  "ptA": "Skilled work stays limited to whoever's already inside the word-of-mouth radius",
+  "ptB": "Skilled work is discoverable and trusted by buyers outside that radius",
+  "povU": "skilled tradespeople whose work never travels past word-of-mouth",
+  "povN": "a visible track record they can point to beyond personal referrals",
+  "povI": "right now their reputation is real but invisible outside a small radius, with no way to show it to a stranger",
+  "ideas": "A simple public profile page — photos of past work, 3 named references, contact info — shareable in one link\nA local 'vouched for by neighbours' badge, where a few trusted community members back someone's work quality\nA shared local directory listing several tradespeople by skill and neighbourhood, on one simple page\nA referral chain that's actually visible — a customer refers one more person, and it's tracked, not just word of mouth\nA short review form after each job, building a visible track record over time",
+  "p4idea": "A one-page public profile for one tradesperson — photos, 3 references, contact info — shared in a local marketplace group for a month",
+  "p4q": "Does a visible track record actually bring in work from outside their existing referral radius?",
+  "p4mat": "A phone camera, a simple one-page site, access to one local marketplace group",
+  "p4expect": "We expect this to outperform a paper certificate, since buyers here don't ask for one — testing whether visibility itself is the real lever",
+  "t5who": "1-2 tradespeople, tracked over one month",
+  "t5watch": "Whether any new job comes from outside their prior referral network, and what led the new customer to call",
+  "t5wrong": "If no new work comes in even with visibility, the bottleneck isn't discoverability either — it may be trust in an unfamiliar area, and that needs testing separately",
+  "t5learn": ""
+}

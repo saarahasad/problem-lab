@@ -1,0 +1,20 @@
+{
+  "e1who": "Two class 11 students and one schoolteacher",
+  "e1said": "No one at our school has gone to a top college before. I didn't even know the entrance exam existed until a friend mentioned it.",
+  "e1did": "Studied only from the textbook, assumed the exam was for students from 'good' schools, ruled themselves out early",
+  "e1surprise": "It's not ability missing — it's that nobody around them has ever done it, so the whole idea never becomes real enough to prepare for.",
+  "ptA": "Capable students self-select out because no one around them has done it before",
+  "ptB": "Students see the path as realistically possible and know what it actually requires",
+  "povU": "capable students at schools with no track record of premier-college admits",
+  "povN": "an early, credible signal that this path is actually open to them",
+  "povI": "without a visible precedent, the exam and the college stay abstract, not something to prepare for",
+  "ideas": "A single webpage: a short video from a near-peer who got in, talking through their path, plus a plain-language breakdown of the syllabus\nA public tracker celebrating whoever attempts the exam, regardless of outcome, to normalize trying\nA study-buddy matching form pairing students prepping for the same exam, reducing isolation\nAn early (class 9-10), low-stakes session that just names the exam, before decision-pressure hits\nA curated, weekly study plan built entirely from existing free public resources",
+  "p4idea": "A single webpage with a 3-minute mentor video and a plain-language syllabus breakdown, shared with one class over WhatsApp",
+  "p4q": "Does seeing someone who looks and started like them change how many students say they'd consider preparing?",
+  "p4mat": "One recorded video, one simple webpage, a class WhatsApp group",
+  "p4expect": "We expect belief to shift more than information does — testing that with a quick before/after show of hands",
+  "t5who": "One class of roughly 30 students, before and after seeing the page",
+  "t5watch": "How many say they'd consider preparing, and whether any follow up weeks later",
+  "t5wrong": "If interest doesn't shift even after a credible example, the barrier is deeper than belief — likely cost or academic gaps that need addressing directly",
+  "t5learn": ""
+}
