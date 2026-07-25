@@ -33,11 +33,13 @@ Replace `<your-username>` and `<repo-name>` with your GitHub username and reposi
 ### 3. Turn on GitHub Pages
 
 1. Open the repo on GitHub → **Settings** → **Pages**
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**
-3. Choose **Branch: `main`**, folder **`/ (root)`**
-4. Click **Save**
+2. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch”)
+3. Push to `main` — the **Deploy to GitHub Pages** workflow runs automatically
+4. Check **Actions** for the run; when it finishes, your URL appears under **Settings → Pages**
 
-After a minute or two, GitHub shows your live URL at the top of the Pages settings page.
+After a minute or two, the site is live at:
+
+`https://<your-username>.github.io/<repo-name>/`
 
 ## What's included
 
